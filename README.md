@@ -1,6 +1,8 @@
 # Credit-Card-Fraud-Detection-ML-Model
 Credit card fraud poses a significant threat to financial institutions and customers, leading to major monetary losses and data security risks. 
+
 💳 Credit Card Fraud Detection
+
 📌 Overview
 
 This project aims to detect fraudulent credit card transactions using data analysis and machine learning techniques. The goal is to identify suspicious transactions and minimize financial losses.
